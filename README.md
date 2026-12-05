@@ -18,7 +18,7 @@ Fidget toys and ten games for the Galaxy Watch, including a first-person 3D zomb
 </td>
 <td width="50%" valign="top">
 
-**[RxGuard](https://github.com/aryaaditya067-lab/RxGuard)**<br>
+**[RxGuard](https://github.com/aryaaditya067-lab/RxGuard)** · [live](https://rxguard-umber.vercel.app)<br>
 Locks a pharmacy bill until every antibiotic in it is verified, and turns sales data into an outbreak early warning.<br>
 <sub>React · Firebase · Tailwind CSS</sub>
 
@@ -27,7 +27,7 @@ Locks a pharmacy bill until every antibiotic in it is verified, and turns sales 
 <tr>
 <td width="50%" valign="top">
 
-**[SafeRoute](https://github.com/aryaaditya067-lab/Saferoute)**<br>
+**[SafeRoute](https://github.com/aryaaditya067-lab/Saferoute)** · [live](https://saferoute-rho-topaz.vercel.app)<br>
 Navigation that compares the fastest, balanced and safest routes, using recent crime news on the map.<br>
 <sub>Next.js · Spring Boot · MongoDB</sub>
 
@@ -50,7 +50,7 @@ A live synced-lyrics wallpaper for Windows that follows whatever song is playing
 </td>
 <td width="50%" valign="top">
 
-**[DrainSafe](https://github.com/aryaaditya067-lab/drainsafe)**<br>
+**[DrainSafe](https://github.com/aryaaditya067-lab/drainsafe)** · [live](https://drainsafe-sz37.vercel.app)<br>
 A drain monitoring console for water level, gas and flow sensors, fed live by an ESP32 over Bluetooth.<br>
 <sub>React · TypeScript · ESP32</sub>
 
