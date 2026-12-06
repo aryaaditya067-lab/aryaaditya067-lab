@@ -41,12 +41,7 @@ A first-person zombie horror game that runs on a Galaxy Watch. The whole 3D vill
 
 ### Tools
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,androidstudio,firebase,java,spring,ts,react,nextjs,tailwind,mongodb,cpp,py&theme=dark&perline=12">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,firebase,java,spring,ts,react,nextjs,tailwind,mongodb,cpp,py&theme=light&perline=12" alt="Kotlin, Android Studio, Firebase, Java, Spring, TypeScript, React, Next.js, Tailwind CSS, MongoDB, C++, Python" width="100%">
-</picture>
-
-<sub>Also Jetpack Compose and Wear OS.</sub>
+<img src="assets/tools.svg?v=2" alt="Tools: Kotlin, Jetpack Compose, Wear OS, Android Studio, Firebase, TypeScript, React, Next.js, Tailwind CSS, Java, Spring Boot, MongoDB, C++, Python, Git" width="100%">
 
 &nbsp;
 

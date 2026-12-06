@@ -353,6 +353,36 @@ def status():
     return ''.join(o)
 
 
+# ---------------------------------------------------------------- tools card
+
+TOOL_ROWS = [
+    ('WRIST & PHONE', ['Kotlin', 'Jetpack Compose', 'Wear OS', 'Android Studio', 'Firebase']),
+    ('WEB', ['TypeScript', 'React', 'Next.js', 'Tailwind CSS']),
+    ('BACKEND & MORE', ['Java', 'Spring Boot', 'MongoDB', 'C++', 'Python', 'Git']),
+]
+
+
+def tools():
+    W, rowh, pad = 1200, 66, 34
+    H = pad * 2 + rowh * len(TOOL_ROWS) - 14
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none" role="img" '
+         f'aria-label="Tools: ' + '; '.join(', '.join(r[1]) for r in TOOL_ROWS) + '.">']
+    o.append(f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="34" fill="#05070a" stroke="#2a3139" stroke-width="2"/>')
+    for k, (lab, items) in enumerate(TOOL_ROWS):
+        y = pad + k * rowh
+        o.append(f'<path d="{semi.path(lab, 12, 52, y + 30, tracking=0.18)}" fill="{OLED_MUTED}"/>')
+        x = 250
+        for j, t in enumerate(items):
+            tw = med.width(t, 18) + 52
+            o.append(f'<rect x="{num(x)}" y="{y + 4}" width="{num(tw)}" height="44" rx="22" fill="#11161c" stroke="#262d35" stroke-width="1.5"/>')
+            o.append(f'<circle cx="{num(x + 22)}" cy="{y + 26}" r="5" fill="{MINT}">'
+                     f'<animate attributeName="opacity" values="1;0.35;1" dur="3s" begin="{(k * 5 + j) * 0.25:.2f}s" repeatCount="indefinite"/></circle>')
+            o.append(f'<path d="{med.path(t, 18, x + 36, y + 32)}" fill="{OLED_FG}"/>')
+            x += tw + 12
+    o.append('</svg>')
+    return ''.join(o)
+
+
 if __name__ == '__main__':
     for t in THEMES:
         with open(os.path.join(HERE, f'hero-{t}.svg'), 'w') as f:
@@ -363,4 +393,6 @@ if __name__ == '__main__':
             f.write(tile(i, *row))
     with open(os.path.join(HERE, 'status.svg'), 'w') as f:
         f.write(status())
+    with open(os.path.join(HERE, 'tools.svg'), 'w') as f:
+        f.write(tools())
     print('ok')
