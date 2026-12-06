@@ -9,13 +9,13 @@ from fontTools.pens.transformPen import TransformPen
 from make_header import Face
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MINT = '#5EEAD4'
+MINT = '#FF7A1A'
 OLED_FG = '#F5F7FA'
 OLED_MUTED = '#8B949E'
 OLED_FAINT = '#3A4048'
 
 THEMES = {
-    'light': dict(fg='#1f2328', muted='#59636e', faint='#818b98', accent='#0f766e'),
+    'light': dict(fg='#1f2328', muted='#59636e', faint='#818b98', accent='#c2410c'),
     'dark': dict(fg='#f0f6fc', muted='#9198a1', faint='#6e7681', accent=MINT),
 }
 
@@ -219,7 +219,7 @@ def icon(kind, cx, cy):
     if kind == 'pill':
         return (f'<g transform="rotate(-40 {cx} {cy})"><rect x="{cx - 14}" y="{cy - 32}" width="28" height="64" rx="14" {s}/>'
                 f'<path d="M{cx - 14} {cy}H{cx + 14}" {s}/><rect x="{cx - 12.4}" y="{cy + 1.6}" width="24.8" height="28.8" rx="12.4" '
-                f'fill="{MINT}" fill-opacity="0.35"/></g>'
+                f'fill="{MINT}" fill-opacity="0.7"/></g>'
                 f'<g><circle cx="{cx + 26}" cy="{cy + 22}" r="12" fill="#000" stroke="{MINT}" stroke-width="3"/>'
                 f'<path d="M{cx + 20.5} {cy + 22}l4 4l7 -8" stroke="{MINT}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>'
                 f'<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3;0.4;0.9;1" dur="4s" repeatCount="indefinite"/></g>')
@@ -253,7 +253,7 @@ def icon(kind, cx, cy):
         d = f'M{cx} {cy - 34}C{cx - 6} {cy - 22} {cx - 26} {cy - 4} {cx - 26} {cy + 10}a26 26 0 0 0 52 0C{cx + 26} {cy - 4} {cx + 6} {cy - 22} {cx} {cy - 34}Z'
         wave = ''.join(f'q5 -5 10 0t10 0' for _ in range(6))
         return (f'<clipPath id="dropc"><path d="{d}"/></clipPath>'
-                f'<g clip-path="url(#dropc)"><path d="M{cx - 60} {cy + 8}{wave}V{cy + 40}H{cx - 60}Z" fill="{MINT}" fill-opacity="0.45">'
+                f'<g clip-path="url(#dropc)"><path d="M{cx - 60} {cy + 8}{wave}V{cy + 40}H{cx - 60}Z" fill="{MINT}" fill-opacity="0.7">'
                 f'<animateTransform attributeName="transform" type="translate" values="0 2;20 -4;0 2" dur="3s" repeatCount="indefinite"/></path></g>'
                 f'<path d="{d}" {s}/>')
     return ''
@@ -332,7 +332,7 @@ def status():
     for k, (lab, val, ic) in enumerate(items):
         x = 40 + k * colw
         icx, icy = x + 44, H / 2
-        o.append(f'<circle cx="{num(icx)}" cy="{icy}" r="30" fill="#0f1a1a" stroke="{MINT}" stroke-opacity="0.35" stroke-width="2"/>')
+        o.append(f'<circle cx="{num(icx)}" cy="{icy}" r="30" fill="#1f130a" stroke="{MINT}" stroke-opacity="0.35" stroke-width="2"/>')
         s = f'stroke="{MINT}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"'
         if ic == 'code':
             o.append(f'<path d="M{num(icx - 6)} {icy - 9}l-9 9l9 9M{num(icx + 6)} {icy - 9}l9 9l-9 9" {s}/>')

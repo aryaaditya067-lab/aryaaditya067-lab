@@ -9,7 +9,7 @@ I build apps for the wrist and the web: games and tools for Wear OS, Android app
 
 <p align="center">
 <a href="https://www.linkedin.com/in/aditya-arya-168a63241/"><img src="https://img.shields.io/badge/LinkedIn-Aditya%20Arya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:adityaaryaatwork@gmail.com"><img src="https://img.shields.io/badge/Email-adityaaryaatwork%40gmail.com-0b0f14?style=for-the-badge&logo=gmail&logoColor=5EEAD4" alt="Email"></a>
+<a href="mailto:adityaaryaatwork@gmail.com"><img src="https://img.shields.io/badge/Email-adityaaryaatwork%40gmail.com-0b0f14?style=for-the-badge&logo=gmail&logoColor=FF7A1A" alt="Email"></a>
 </p>
 
 &nbsp;
