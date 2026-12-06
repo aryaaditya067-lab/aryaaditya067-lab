@@ -8,58 +8,26 @@ I build apps for the wrist and the web: games and tools for Wear OS, Android app
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya%20Arya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-arya-168a63241/)
 [![Email](https://img.shields.io/badge/Email-adityaaryaatwork%40gmail.com-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:adityaaryaatwork@gmail.com)
 
+&nbsp;
+
 ### Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p>
+<a href="https://github.com/aryaaditya067-lab/FidgetOrb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/fidgetorb-dark.svg"><img src="assets/cards/fidgetorb-light.svg" alt="FidgetOrb" width="49%"></picture></a>
+<a href="https://github.com/aryaaditya067-lab/RxGuard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/rxguard-dark.svg"><img src="assets/cards/rxguard-light.svg" alt="RxGuard" width="49%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/aryaaditya067-lab/Saferoute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/saferoute-dark.svg"><img src="assets/cards/saferoute-light.svg" alt="Saferoute" width="49%"></picture></a>
+<a href="https://github.com/aryaaditya067-lab/Mark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mark-dark.svg"><img src="assets/cards/mark-light.svg" alt="Mark" width="49%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/aryaaditya067-lab/lyric-constellation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lyric-dark.svg"><img src="assets/cards/lyric-light.svg" alt="lyric-constellation" width="49%"></picture></a>
+<a href="https://github.com/aryaaditya067-lab/drainsafe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/drainsafe-dark.svg"><img src="assets/cards/drainsafe-light.svg" alt="drainsafe" width="49%"></picture></a>
+</p>
 
-**[Fidget Orb](https://github.com/aryaaditya067-lab/FidgetOrb)**<br>
-Fidget toys and ten games for the Galaxy Watch, including a first-person 3D zombie shooter drawn without a game engine.<br>
-<sub>Kotlin · Jetpack Compose · Wear OS</sub>
+<sub>Try them live: [RxGuard](https://rxguard-umber.vercel.app) · [SafeRoute](https://saferoute-rho-topaz.vercel.app) · [DrainSafe](https://drainsafe-sz37.vercel.app)</sub>
 
-</td>
-<td width="50%" valign="top">
-
-**[RxGuard](https://github.com/aryaaditya067-lab/RxGuard)** · [live](https://rxguard-umber.vercel.app)<br>
-Locks a pharmacy bill until every antibiotic in it is verified, and turns sales data into an outbreak early warning.<br>
-<sub>React · Firebase · Tailwind CSS</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[SafeRoute](https://github.com/aryaaditya067-lab/Saferoute)** · [live](https://saferoute-rho-topaz.vercel.app)<br>
-Navigation that compares the fastest, balanced and safest routes, using recent crime news on the map.<br>
-<sub>Next.js · Spring Boot · MongoDB</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Mark](https://github.com/aryaaditya067-lab/Mark)**<br>
-An offline-first AI assistant across Android, Wear OS and Windows, controlled by voice.<br>
-<sub>Kotlin · Jetpack Compose · Firebase · Groq</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Lyric Constellation](https://github.com/aryaaditya067-lab/lyric-constellation)**<br>
-A live synced-lyrics wallpaper for Windows that follows whatever song is playing.<br>
-<sub>Windows · on Gumroad</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[DrainSafe](https://github.com/aryaaditya067-lab/drainsafe)** · [live](https://drainsafe-sz37.vercel.app)<br>
-A drain monitoring console for water level, gas and flow sensors, fed live by an ESP32 over Bluetooth.<br>
-<sub>React · TypeScript · ESP32</sub>
-
-</td>
-</tr>
-</table>
+&nbsp;
 
 ### Featured: Night Village
 
@@ -67,9 +35,18 @@ A first-person zombie horror game that runs on a Galaxy Watch. The whole 3D vill
 
 <img src="assets/night-village.png" alt="Night Village on the watch: zombies on the main street, the Butcher boss at the church, crawlers in the graveyard" width="100%">
 
+&nbsp;
+
 ### Tools
 
-Kotlin · Jetpack Compose · Android · Wear OS · Firebase · Java · Spring Boot · TypeScript · React · Next.js · Tailwind CSS · C++ · Python
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,androidstudio,firebase,java,spring,ts,react,nextjs,tailwind,mongodb,cpp,py&theme=dark&perline=12">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,firebase,java,spring,ts,react,nextjs,tailwind,mongodb,cpp,py&theme=light&perline=12" alt="Kotlin, Android Studio, Firebase, Java, Spring, TypeScript, React, Next.js, Tailwind CSS, MongoDB, C++, Python" width="100%">
+</picture>
+
+<sub>Also Jetpack Compose and Wear OS.</sub>
+
+&nbsp;
 
 ### Right now
 
